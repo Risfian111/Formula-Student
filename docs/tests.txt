@@ -1,0 +1,30 @@
+test_correlation (__main__.Release.test_correlation) ... ok
+test_data (__main__.Release.test_data) ... ok
+test_f1 (__main__.Release.test_f1) ... ok
+test_geometry (__main__.Release.test_geometry) ... ok
+test_model_contract (__main__.Release.test_model_contract) ... ok
+test_physics (__main__.Release.test_physics) ... ok
+test_regression (__main__.Release.test_regression) ... ok
+test_source (__main__.Release.test_source) ... ok
+test_tires (__main__.Release.test_tires) ... ok
+test_virtual_daq (__main__.Release.test_virtual_daq) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 8.893s
+
+OK
+test_all_stl_resolve (__main__.GrandPrix.test_all_stl_resolve) ... ok
+test_clean_scene_meshes (__main__.GrandPrix.test_clean_scene_meshes) ... ok
+test_logging_sources (__main__.GrandPrix.test_logging_sources) ... ok
+test_only_five_visual_entries_differ (__main__.GrandPrix.test_only_five_visual_entries_differ) ... ok
+test_recompute_lap (__main__.GrandPrix.test_recompute_lap) ... ok
+test_saved_lap (__main__.GrandPrix.test_saved_lap) ... ok
+test_smoke_uses_visual_scene_with_identical_obs (__main__.GrandPrix.test_smoke_uses_visual_scene_with_identical_obs) ... ok
+test_soc_bus_is_percent (__main__.GrandPrix.test_soc_bus_is_percent) ... ok
+test_standalone_player (__main__.GrandPrix.test_standalone_player) ... ok
+test_visual_solid_ports_and_zero_mass (__main__.GrandPrix.test_visual_solid_ports_and_zero_mass) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 19.122s
+
+OK

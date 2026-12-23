@@ -1,0 +1,104 @@
+{
+  "vehicle": "FS01",
+  "version": "3.0",
+  "drive": "RWD_1M_OPEN",
+  "status": "Study assumptions. Not measured, homologated or a hardware calibration.",
+  "geometry": {
+    "wheelbase_m": 1.53,
+    "track_m": [
+      1.238,
+      1.15
+    ],
+    "tire_radius_m": 0.23323,
+    "tire_width_m": 0.1905,
+    "cg_from_front_m": 0.8,
+    "cg_height_m": 0.289,
+    "pinion_radius_m": 0.01365,
+    "study_rack_limit_mm": 17,
+    "bump_mm": 26,
+    "rebound_mm": 26,
+    "front_outer_rod_Y_m": 0.60446,
+    "rear_inner_rod_Z_m": 0.248328,
+    "rear_inner_rod_X_m": 0.00782,
+    "aero_inset_mm": 50
+  },
+  "motor": {
+    "units": 1,
+    "data": "Power.MotorL2",
+    "gear": 2,
+    "gear_eff": 0.97,
+    "regen_Nm": 26,
+    "cooling_W_K": 105
+  },
+  "battery": {
+    "initial_soc": 0.8,
+    "min_soc": 0.1,
+    "max_soc": 0.95,
+    "R1_ohm": 0.012,
+    "C1_F": 2200,
+    "limit_A": 235,
+    "charge_A": 55,
+    "heat_capacity_J_K": 38000,
+    "cooling_W_K": 33,
+    "ambient_C": 27,
+    "data": "Power.Battery"
+  },
+  "suspension": {
+    "spring_N_m": [
+      82087.5,
+      76625
+    ],
+    "damper_Ns_m": [
+      6000,
+      6100
+    ],
+    "motion_ratio_proxy": [
+      0.6,
+      0.62
+    ],
+    "arb_N_m": [
+      4200,
+      3600
+    ],
+    "bumpstop_N_m": 170000
+  },
+  "aero": {
+    "Cd": 1.0,
+    "Cl": -2.5,
+    "area_m2": 1.2,
+    "rho": 1.225,
+    "front_balance": 0.46
+  },
+  "screen": {
+    "total_kg": 300,
+    "unsprung_kg_each": 12,
+    "inertia_kgm2": [
+      43,
+      192,
+      206
+    ],
+    "wheel_kgm2": 0.6,
+    "rolling": 0.015,
+    "max_brake_Nm": 940,
+    "front_brake_bias": 0.62,
+    "target_slip": 0.11,
+    "tire_k": 306652,
+    "tire_c": 300,
+    "dt_s": 0.002,
+    "logging_Hz": 50,
+    "sensor_seed": 2042
+  },
+  "gates": {
+    "front_zero_Nm": 0.5,
+    "rear_match_Nm": 1.0,
+    "min_rear_peak_Nm": 2,
+    "target_skid_radius_m": 9.125,
+    "path_halfwidth_m": 1.5,
+    "kc_residual_m": 1e-06
+  },
+  "viewer": {
+    "live": true,
+    "first_camera": 1,
+    "refresh_Hz": 20
+  }
+}

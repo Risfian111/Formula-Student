@@ -1,0 +1,50 @@
+{
+  "template": {
+    "triangles": 23028,
+    "cases": 504,
+    "worst_stl": {
+      "corner": "FR",
+      "rack_mm": 17,
+      "wheel_z_mm": -26,
+      "part": "FSAE_Aero_Surfaces.STL",
+      "tire_STL_lower_mm": -29.543030508103193,
+      "tire_STL_upper_mm": -27.543030508103193,
+      "tierod_arm_center_mm": 23.368174929919913,
+      "link_gap_proxy_mm": 7.368174929919913
+    },
+    "worst_link": {
+      "corner": "RL",
+      "rack_mm": 0,
+      "wheel_z_mm": 0,
+      "part": "FSAE_Aero_Surfaces.STL",
+      "tire_STL_lower_mm": 33.67610529699766,
+      "tire_STL_upper_mm": 35.67610529699766,
+      "tierod_arm_center_mm": 16.68106653401022,
+      "link_gap_proxy_mm": 0.6810665340102204
+    }
+  },
+  "FS01": {
+    "triangles": 23028,
+    "cases": 504,
+    "worst_stl": {
+      "corner": "RR",
+      "rack_mm": 0,
+      "wheel_z_mm": 26,
+      "part": "FSAE_Aero_Surfaces.STL",
+      "tire_STL_lower_mm": 10.06027282367561,
+      "tire_STL_upper_mm": 12.06027282367561,
+      "tierod_arm_center_mm": 27.037395822802917,
+      "link_gap_proxy_mm": 11.037395822802917
+    },
+    "worst_link": {
+      "corner": "FL",
+      "rack_mm": -17,
+      "wheel_z_mm": 10,
+      "part": "FSAE_Aero_Surfaces.STL",
+      "tire_STL_lower_mm": 19.9017780302412,
+      "tire_STL_upper_mm": 21.9017780302412,
+      "tierod_arm_center_mm": 23.476167078388844,
+      "link_gap_proxy_mm": 7.476167078388844
+    }
+  }
+}

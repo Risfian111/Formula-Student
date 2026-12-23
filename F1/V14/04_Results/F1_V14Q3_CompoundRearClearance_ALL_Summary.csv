@@ -1,0 +1,5 @@
+Corner,OriginalWorstSampleGap_mm,CandidateWorstSampleGap_mm,CandidateMaxOverlapPercent,ProxyScreenStatus
+FL,34.5088490430748,34.5088490430748,0,PASS sampled proxy gap >=10 mm; NOT CAD-cleared
+FR,34.5088490426639,34.5088490426639,0,PASS sampled proxy gap >=10 mm; NOT CAD-cleared
+RL,-43.2392895063918,21.5448205864864,0,PASS sampled proxy gap >=10 mm; NOT CAD-cleared
+RR,-43.2392894959518,21.5448206009636,0,PASS sampled proxy gap >=10 mm; NOT CAD-cleared

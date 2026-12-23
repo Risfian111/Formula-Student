@@ -1,0 +1,5 @@
+Corner,MinWheelTravel_mm,MaxWheelTravel_mm,MaxAbsCamberChange_deg,MaxAbsTieRodMismatch_mm,MaxClosureError_mm
+FL,-73.44,74.36,0.992,5.396,1.66533453693773e-13
+FR,-73.44,74.36,0.992,5.396,1.66533453693773e-13
+RL,-68.65,69.57,1.009,5.433,2.22044604925031e-13
+RR,-68.65,69.57,1.009,5.433,2.22044604925031e-13

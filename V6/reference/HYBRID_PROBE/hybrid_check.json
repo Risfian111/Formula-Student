@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "channels": 35,
+  "rows_checked": 251,
+  "samples": 1252,
+  "delay_s": 0.02,
+  "driver_echo_max": {
+    "handwheel_rad": 0.0,
+    "throttle": 0.0,
+    "brake": 0.0
+  },
+  "command_peak": {
+    "handwheel_rad": 0.29010589873445675,
+    "throttle": 1.0,
+    "brake": 0.2849544000000002
+  },
+  "position_change_m": 387.3391461084834,
+  "peak_grid_log_delta": 4.99978511925292e-08,
+  "actuation_observed": true,
+  "scope": "Delayed Driver bus and logged sm_car channels. Check steering direction against physical data separately."
+}

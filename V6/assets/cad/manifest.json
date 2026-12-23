@@ -1,0 +1,194 @@
+[
+  {
+    "group": "body",
+    "name": "paint",
+    "file": "G5_body_paint.stl",
+    "color": "182947"
+  },
+  {
+    "group": "body",
+    "name": "carbon",
+    "file": "G5_body_carbon.stl",
+    "color": "161b23"
+  },
+  {
+    "group": "body",
+    "name": "accent",
+    "file": "G5_body_accent.stl",
+    "color": "f9bc1d"
+  },
+  {
+    "group": "body",
+    "name": "livery",
+    "file": "G5_body_livery.stl",
+    "color": "ea2148"
+  },
+  {
+    "group": "body",
+    "name": "white",
+    "file": "G5_body_white.stl",
+    "color": "eeeeeb"
+  },
+  {
+    "group": "body",
+    "name": "metal",
+    "file": "G5_body_metal.stl",
+    "color": "85929d"
+  },
+  {
+    "group": "wheel",
+    "name": "rubber",
+    "file": "G5_wheel_rubber.stl",
+    "color": "191c22"
+  },
+  {
+    "group": "wheel",
+    "name": "rim",
+    "file": "G5_wheel_rim.stl",
+    "color": "292e39"
+  },
+  {
+    "group": "wheel",
+    "name": "spoke",
+    "file": "G5_wheel_spoke.stl",
+    "color": "777e8b"
+  },
+  {
+    "group": "wheel",
+    "name": "band",
+    "file": "G5_wheel_band.stl",
+    "color": "e62236"
+  },
+  {
+    "group": "wheel",
+    "name": "letter",
+    "file": "G5_wheel_letter.stl",
+    "color": "ffd047"
+  },
+  {
+    "group": "venue",
+    "name": "4d5054",
+    "file": "G5_venue_4d5054.stl",
+    "color": "4d5054"
+  },
+  {
+    "group": "venue",
+    "name": "e8e8df",
+    "file": "G5_venue_e8e8df.stl",
+    "color": "e8e8df"
+  },
+  {
+    "group": "venue",
+    "name": "626669",
+    "file": "G5_venue_626669.stl",
+    "color": "626669"
+  },
+  {
+    "group": "venue",
+    "name": "518040",
+    "file": "G5_venue_518040.stl",
+    "color": "518040"
+  },
+  {
+    "group": "venue",
+    "name": "10a58a",
+    "file": "G5_venue_10a58a.stl",
+    "color": "10a58a"
+  },
+  {
+    "group": "venue",
+    "name": "8b9298",
+    "file": "G5_venue_8b9298.stl",
+    "color": "8b9298"
+  },
+  {
+    "group": "venue",
+    "name": "1886ae",
+    "file": "G5_venue_1886ae.stl",
+    "color": "1886ae"
+  },
+  {
+    "group": "venue",
+    "name": "ce1b38",
+    "file": "G5_venue_ce1b38.stl",
+    "color": "ce1b38"
+  },
+  {
+    "group": "venue",
+    "name": "b5a387",
+    "file": "G5_venue_b5a387.stl",
+    "color": "b5a387"
+  },
+  {
+    "group": "venue",
+    "name": "fbc539",
+    "file": "G5_venue_fbc539.stl",
+    "color": "fbc539"
+  },
+  {
+    "group": "venue",
+    "name": "58646c",
+    "file": "G5_venue_58646c.stl",
+    "color": "58646c"
+  },
+  {
+    "group": "venue",
+    "name": "122239",
+    "file": "G5_venue_122239.stl",
+    "color": "122239"
+  },
+  {
+    "group": "venue",
+    "name": "214987",
+    "file": "G5_venue_214987.stl",
+    "color": "214987"
+  },
+  {
+    "group": "venue",
+    "name": "131924",
+    "file": "G5_venue_131924.stl",
+    "color": "131924"
+  },
+  {
+    "group": "venue",
+    "name": "163f2b",
+    "file": "G5_venue_163f2b.stl",
+    "color": "163f2b"
+  },
+  {
+    "group": "venue",
+    "name": "dbe5df",
+    "file": "G5_venue_dbe5df.stl",
+    "color": "dbe5df"
+  },
+  {
+    "group": "venue",
+    "name": "427185",
+    "file": "G5_venue_427185.stl",
+    "color": "427185"
+  },
+  {
+    "group": "venue",
+    "name": "f6741a",
+    "file": "G5_venue_f6741a.stl",
+    "color": "f6741a"
+  },
+  {
+    "group": "venue",
+    "name": "efbc8d",
+    "file": "G5_venue_efbc8d.stl",
+    "color": "efbc8d"
+  },
+  {
+    "group": "venue",
+    "name": "bd3145",
+    "file": "G5_venue_bd3145.stl",
+    "color": "bd3145"
+  },
+  {
+    "group": "venue",
+    "name": "594938",
+    "file": "G5_venue_594938.stl",
+    "color": "594938"
+  }
+]

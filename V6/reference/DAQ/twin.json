@@ -1,0 +1,97 @@
+{
+  "source": "daq.csv",
+  "vehicle": "01",
+  "mode": "DAQ",
+  "quality": {
+    "p95_delay_ms": 40.0,
+    "max_delay_ms": 40.0,
+    "median_interval_ms": 19.999999999999574,
+    "largest_gap_s": 0.32000000000000006,
+    "gaps_over_250ms": 1,
+    "missing_intervals_estimate": 15,
+    "max_can_skew_ms": 0.0,
+    "note": "Missing intervals assume periodic sampling. A data rejection may coincide with a gap."
+  },
+  "matched_energy": {
+    "common_s": 33.64,
+    "input_Wh": 14.79584082583331,
+    "reference_Wh": 14.780885266260308,
+    "input_km": 0.24982902777777766,
+    "reference_km": 0.24986469532455566,
+    "input_Wh_km": 59.22386584714317,
+    "reference_Wh_km": 59.15555715888968,
+    "delta_Wh_km": 0.06830868825349512
+  },
+  "frames": 1701,
+  "valid": 1684,
+  "rejected": {
+    "WARMUP": 2,
+    "DROPOUT_512": 15
+  },
+  "delay_ms": 40.0,
+  "excluded_s": 0.32000000000000006,
+  "energy_Wh": 14.79584082583331,
+  "km": 0.24982902777777766,
+  "Wh_km": 59.22386584714317,
+  "soc_end": 0.7997105540053777,
+  "voltage_outliers": 0,
+  "metrics": {
+    "speed_kmh": {
+      "n": 1684,
+      "raw_rmse": 0.08247126273519707,
+      "aligned_rmse": 0.06138583939723757,
+      "bias": -0.0038080863064132997,
+      "max_abs": 0.2196640799999976
+    },
+    "yaw_rate_dps": {
+      "n": 1684,
+      "raw_rmse": 1.0038770961078154,
+      "aligned_rmse": 0.11810096345122888,
+      "bias": 0.00016909979976254002,
+      "max_abs": 0.4619838700000045
+    },
+    "pack_A": {
+      "n": 1684,
+      "raw_rmse": 0.6109450800943125,
+      "aligned_rmse": 0.15014653509363796,
+      "bias": 0.005728893877428155,
+      "max_abs": 0.45182394400000003
+    },
+    "pack_V": {
+      "n": 1684,
+      "raw_rmse": 0.083139740655253,
+      "aligned_rmse": 0.08116130502158007,
+      "bias": -0.0006262843824224212,
+      "max_abs": 0.3759317999999894
+    },
+    "soc": {
+      "n": 1684,
+      "raw_rmse": 0.0001088964952171847,
+      "aligned_rmse": 0.00010890262661496384,
+      "bias": -1.8385564726759172e-06,
+      "max_abs": 0.0003770130000000371
+    },
+    "pack_C": {
+      "n": 1684,
+      "raw_rmse": 0.07776808038705772,
+      "aligned_rmse": 0.07776803047618568,
+      "bias": 0.00018670897862228792,
+      "max_abs": 0.2709663599999992
+    },
+    "motor_C": {
+      "n": 1684,
+      "raw_rmse": 0.08354053413291918,
+      "aligned_rmse": 0.0832271228818817,
+      "bias": 0.001257803931116397,
+      "max_abs": 0.2882961399999999
+    },
+    "FL_rpm": {
+      "n": 1684,
+      "raw_rmse": 1.3112103724091937,
+      "aligned_rmse": 1.0446913031617695,
+      "bias": 0.005034232541568226,
+      "max_abs": 4.2193320000000085
+    }
+  },
+  "scope": "Read-only observer. Examples are synthetic. No calibration of a real car."
+}

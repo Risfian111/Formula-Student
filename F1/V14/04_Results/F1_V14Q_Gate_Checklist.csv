@@ -1,0 +1,10 @@
+Gate,Status,Interpretation
+Simscape M/N/O/P evidence,PASS,"Verified saved reports and solver run counts"
+Four-corner static calibration,PASS,"Uses assumed support loads, fixed chassis"
+Local positive wheel rate,PASS,"Within tested force range, not manufacturer data"
+Soft stop travel reduction,PASS,"Penalty soft stop; penetration permitted"
+3D camber/toe signal acquisition,PASS,"Simplified upright frame, not tire camber certification"
+V14P hold convergence <= 0.10 mm/s,CHECK,"V14P uses 3.40-3.90 s hold window; extended hold recommended"
+3D tire/chassis/link clearance verified,OPEN,"Rear AABB overlap is screening, not proven collision"
+True A-arm / steering geometry validated,OPEN,"Two-pivot A-arm/caster/steering rack not yet complete"
+Free chassis and tire-ground contact,OPEN,"Intentionally deferred to V15+ after mechanical validation"

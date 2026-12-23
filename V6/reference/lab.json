@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "stages": {
+    "ENGINEERING": {
+      "passed": true
+    },
+    "DAQ": {
+      "passed": true,
+      "valid": 1684,
+      "delay_ms": 40.0
+    },
+    "CAN": {
+      "passed": true,
+      "valid": 1684,
+      "delay_ms": 40.0
+    },
+    "HOLDOUT": {
+      "passed": true,
+      "fit_improves_B": false
+    },
+    "LOOP": {
+      "passed": true,
+      "rows": 2008,
+      "run_accepted": true,
+      "diagnostics": []
+    },
+    "OFFSET": {
+      "passed": true,
+      "rows": 568,
+      "run_accepted": false,
+      "diagnostics": [
+        "y_m"
+      ]
+    },
+    "TORQUE": {
+      "passed": true,
+      "rows": 408,
+      "run_accepted": false,
+      "diagnostics": [
+        "FRONT_DRIVE",
+        "REAR_DIFFERENCE",
+        "FRONT_DRIVE",
+        "REAR_DIFFERENCE",
+        "FRONT_DRIVE",
+        "REAR_DIFFERENCE"
+      ]
+    },
+    "HYBRID": {
+      "passed": true,
+      "rows": 2008,
+      "run_accepted": true,
+      "diagnostics": []
+    }
+  },
+  "scope": "Offline numerical tests. No MATLAB, actual vehicle or Unreal validation."
+}

@@ -1,0 +1,10 @@
+[
+ {"no":"33","name":"Aruna","style":"Hemat energi","base":"086248","accent":"C7FF39","trim":"EEFECF","limit":23.8,"ay":6.45,"braking":3.20,"pedal":0.80,"headway":0.40,"attack":0.13,"line":0.24,"look":5.0,"delay":0.28},
+ {"no":"12","name":"Jati","style":"Rem terlambat","base":"BE1E34","accent":"FFE89B","trim":"F3333D","limit":26.15,"ay":7.1,"braking":4.45,"pedal":0.94,"headway":0.30,"attack":0.44,"line":0.36,"look":4.9,"delay":0.19},
+ {"no":"24","name":"Bima","style":"Defensif","base":"163CA5","accent":"A8E4FF","trim":"4687FF","limit":24.7,"ay":6.85,"braking":3.55,"pedal":0.87,"headway":0.35,"attack":0.31,"line":0.56,"look":5.15,"delay":0.24},
+ {"no":"55","name":"Kirana","style":"Apex awal","base":"F96D0B","accent":"183651","trim":"FBCE43","limit":25.7,"ay":7.25,"braking":3.85,"pedal":0.92,"headway":0.30,"attack":0.48,"line":0.74,"look":5.7,"delay":0.20},
+ {"no":"07","name":"Sena","style":"Halus","base":"862DA4","accent":"FEB4EB","trim":"CF40E1","limit":25.8,"ay":7.3,"braking":3.65,"pedal":0.89,"headway":0.39,"attack":0.32,"line":0.33,"look":6.0,"delay":0.30},
+ {"no":"01","name":"Aksa","style":"A* adaptif","base":"0B2152","accent":"FFD330","trim":"F22435","limit":28.65,"ay":7.75,"braking":4.20,"pedal":1.0,"headway":0.24,"attack":1.0,"line":0.44,"look":5.3,"delay":0.15,"planner":"astar"},
+ {"no":"86","name":"Lintang","style":"Agresif","base":"087C8C","accent":"B4FFEF","trim":"11DDCE","limit":28.0,"ay":7.45,"braking":4.3,"pedal":0.99,"headway":0.27,"attack":0.88,"line":0.41,"look":5.05,"delay":0.23},
+ {"no":"19","name":"Damar","style":"Keluar cepat","base":"D9E3EB","accent":"F85470","trim":"1B2535","limit":27.1,"ay":7.0,"braking":3.6,"pedal":0.97,"headway":0.32,"attack":0.6,"line":0.20,"look":5.35,"delay":0.22}
+]

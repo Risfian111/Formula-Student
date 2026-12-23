@@ -1,0 +1,4 @@
+WebGL 2 ready ['RACE', 8, 5246, [[250.7, 7], [252.72, 5], [258.12, 2]], 1284]
+PASS playback, 10 cameras, 8 cars, A*, passing, pit, telemetry, CSV, finish, mobile width
+WebGL 2 ready ['PIT', 8, 641, [[23.22, 0], [36.34, 5]], 29]
+PASS Twin display, channel switch and mobile width

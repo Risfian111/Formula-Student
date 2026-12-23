@@ -1,0 +1,9 @@
+Corner,Arm,PivotSpacing_mm,FrontBranchLength_mm,RearBranchLength_mm,CosineWithChassisX,NominalCOMShift_mm,Representation
+FL,Upper,280,414.24630354416,400.499687890016,1,0,Midpoint coaxial revolute; 2 structural branches
+FL,Lower,360,466.583325891528,466.583325891528,1,0,Midpoint coaxial revolute; 2 structural branches
+FR,Upper,280,414.24630354416,400.499687890016,1,0,Midpoint coaxial revolute; 2 structural branches
+FR,Lower,360,466.583325891528,466.583325891528,1,0,Midpoint coaxial revolute; 2 structural branches
+RL,Upper,280,389.173804359954,374.508010595234,1,0,Midpoint coaxial revolute; 2 structural branches
+RL,Lower,360,441.368610120838,441.368610120838,1,0,Midpoint coaxial revolute; 2 structural branches
+RR,Upper,280,389.173804359954,374.508010595234,1,0,Midpoint coaxial revolute; 2 structural branches
+RR,Lower,360,441.368610120838,441.368610120838,1,0,Midpoint coaxial revolute; 2 structural branches
