@@ -4,7 +4,7 @@
 
 Delapan mobil listrik berlomba di Hockenheim F sepanjang 4.570,38 m. Aksa (#01) memakai A* untuk memilih jalur dan Dijkstra untuk memeriksa biaya rutenya. Tujuh pengemudi lain memakai profil yang berbeda. Model FS01 menggunakan satu motor belakang, diferensial terbuka dan baterai 230 Ah sesuai tabel template.
 
-[Petunjuk V6](V6/README.md) · [Hasil pengujian](V6/docs/HASIL_UJI.md) · [Studi 12 sesi](V6/reference/study/matrix.csv) · [Format data sensor](V6/inputs/README.md)
+[Petunjuk V6](V6/README.md) · [Hasil pengujian](V6/docs/HASIL_UJI.md) · [Telemetri lengkap 12 sesi](Telemetry/README.md) · [Format data sensor](V6/inputs/README.md)
 
 ![Delapan mobil di lintasan Hockenheim F pada visualisasi Grid 08](docs/FS01_Grid08.png)
 
@@ -50,6 +50,7 @@ python -B tests/verify_files.py
 python -B V6/tests/verify6.py
 python -B V6/tests/all6.py
 python -B -m unittest discover -s tests -p "test_*.py"
+python -B tests/verify_telemetry.py
 ```
 
 Periksa checksum sebelum mengubah konfigurasi. Hasil baru masuk ke `results/` dan diagnostik ke `work/`. Rekaman bawaan merupakan simulasi. Pengujian Python tidak memverifikasi kompilasi MATLAB, kesesuaian kendaraan fisik atau operasi HIL.

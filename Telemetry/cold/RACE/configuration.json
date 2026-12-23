@@ -1,0 +1,546 @@
+{
+  "settings": {
+    "laps": 2,
+    "duration_s": 630,
+    "step_s": 0.02,
+    "record_s": 0.1,
+    "dashboard_Hz": 8,
+    "pit": {
+      "speed_mps": 11.0,
+      "service_s": 3.5,
+      "wear_limit": 0.63,
+      "hot_C": 106.0,
+      "scheduled": {
+        "01": 1,
+        "24": 1,
+        "19": 1
+      },
+      "boxes_m": {
+        "33": -74,
+        "12": -66,
+        "24": -58,
+        "55": -50,
+        "07": -42,
+        "01": -34,
+        "86": -26,
+        "19": -18
+      }
+    },
+    "wake": {
+      "length_m": 54,
+      "width_m": 2.3,
+      "drag_cut": 0.3,
+      "downforce_cut": 0.38
+    },
+    "tyres": {
+      "ambient_C": 29.0,
+      "start_C": 35.0,
+      "optimum_C": 78.0,
+      "capacity_J_K": 4700,
+      "wear_J": 950000,
+      "max_grip_loss": 0.32
+    },
+    "contact": {
+      "response": true,
+      "stiffness_N_m": 9600,
+      "damping_Ns_m": 1500,
+      "emergency_gap_m": 7.8
+    },
+    "audit": true,
+    "surface": {
+      "crossfall_deg": 0.65,
+      "ripple_mm": 1.6,
+      "kerb_mm": 48,
+      "wet_start_m": 1070,
+      "wet_end_m": 1820,
+      "wet_grip": 0.78
+    },
+    "ego": {
+      "policy": "astar",
+      "mpc": true,
+      "sample_s": 0.32
+    },
+    "envelope": {
+      "length_m": 3.18,
+      "width_m": 1.52
+    },
+    "check": {
+      "position_m": 0.05,
+      "angle_rad": 0.01,
+      "speed_mps": 0.05,
+      "yaw_rate_radps": 0.02
+    },
+    "wet": false,
+    "condition": "cold"
+  },
+  "drivers": [
+    {
+      "no": "33",
+      "name": "Aruna",
+      "style": "Hemat energi",
+      "base": "086248",
+      "accent": "C7FF39",
+      "trim": "EEFECF",
+      "limit": 23.8,
+      "ay": 6.45,
+      "braking": 3.2,
+      "pedal": 0.8,
+      "headway": 0.4,
+      "attack": 0.13,
+      "line": 0.24,
+      "look": 5.0,
+      "delay": 0.28
+    },
+    {
+      "no": "12",
+      "name": "Jati",
+      "style": "Rem terlambat",
+      "base": "BE1E34",
+      "accent": "FFE89B",
+      "trim": "F3333D",
+      "limit": 26.15,
+      "ay": 7.1,
+      "braking": 4.45,
+      "pedal": 0.94,
+      "headway": 0.3,
+      "attack": 0.44,
+      "line": 0.36,
+      "look": 4.9,
+      "delay": 0.19
+    },
+    {
+      "no": "24",
+      "name": "Bima",
+      "style": "Defensif",
+      "base": "163CA5",
+      "accent": "A8E4FF",
+      "trim": "4687FF",
+      "limit": 24.7,
+      "ay": 6.85,
+      "braking": 3.55,
+      "pedal": 0.87,
+      "headway": 0.35,
+      "attack": 0.31,
+      "line": 0.56,
+      "look": 5.15,
+      "delay": 0.24
+    },
+    {
+      "no": "55",
+      "name": "Kirana",
+      "style": "Apex awal",
+      "base": "F96D0B",
+      "accent": "183651",
+      "trim": "FBCE43",
+      "limit": 25.7,
+      "ay": 7.25,
+      "braking": 3.85,
+      "pedal": 0.92,
+      "headway": 0.3,
+      "attack": 0.48,
+      "line": 0.74,
+      "look": 5.7,
+      "delay": 0.2
+    },
+    {
+      "no": "07",
+      "name": "Sena",
+      "style": "Halus",
+      "base": "862DA4",
+      "accent": "FEB4EB",
+      "trim": "CF40E1",
+      "limit": 25.8,
+      "ay": 7.3,
+      "braking": 3.65,
+      "pedal": 0.89,
+      "headway": 0.39,
+      "attack": 0.32,
+      "line": 0.33,
+      "look": 6.0,
+      "delay": 0.3
+    },
+    {
+      "no": "01",
+      "name": "Aksa",
+      "style": "A* adaptif",
+      "base": "0B2152",
+      "accent": "FFD330",
+      "trim": "F22435",
+      "limit": 28.65,
+      "ay": 7.75,
+      "braking": 4.2,
+      "pedal": 1.0,
+      "headway": 0.24,
+      "attack": 1.0,
+      "line": 0.44,
+      "look": 5.3,
+      "delay": 0.15,
+      "planner": "astar"
+    },
+    {
+      "no": "86",
+      "name": "Lintang",
+      "style": "Agresif",
+      "base": "087C8C",
+      "accent": "B4FFEF",
+      "trim": "11DDCE",
+      "limit": 28.0,
+      "ay": 7.45,
+      "braking": 4.3,
+      "pedal": 0.99,
+      "headway": 0.27,
+      "attack": 0.88,
+      "line": 0.41,
+      "look": 5.05,
+      "delay": 0.23
+    },
+    {
+      "no": "19",
+      "name": "Damar",
+      "style": "Keluar cepat",
+      "base": "D9E3EB",
+      "accent": "F85470",
+      "trim": "1B2535",
+      "limit": 27.1,
+      "ay": 7.0,
+      "braking": 3.6,
+      "pedal": 0.97,
+      "headway": 0.32,
+      "attack": 0.6,
+      "line": 0.2,
+      "look": 5.35,
+      "delay": 0.22
+    }
+  ],
+  "fs01": {
+    "vehicle": "FS01",
+    "version": "3.0",
+    "drive": "RWD_1M_OPEN",
+    "status": "Study assumptions. Not measured, homologated or a hardware calibration.",
+    "geometry": {
+      "wheelbase_m": 1.53,
+      "track_m": [
+        1.238,
+        1.15
+      ],
+      "tire_radius_m": 0.23323,
+      "tire_width_m": 0.1905,
+      "cg_from_front_m": 0.8,
+      "cg_height_m": 0.289,
+      "pinion_radius_m": 0.01365,
+      "study_rack_limit_mm": 17,
+      "bump_mm": 26,
+      "rebound_mm": 26,
+      "front_outer_rod_Y_m": 0.60446,
+      "rear_inner_rod_Z_m": 0.248328,
+      "rear_inner_rod_X_m": 0.00782,
+      "aero_inset_mm": 50
+    },
+    "motor": {
+      "units": 1,
+      "data": "Power.MotorL2",
+      "gear": 2,
+      "gear_eff": 0.97,
+      "regen_Nm": 26,
+      "cooling_W_K": 105
+    },
+    "battery": {
+      "initial_soc": 0.8,
+      "min_soc": 0.1,
+      "max_soc": 0.95,
+      "R1_ohm": 0.012,
+      "C1_F": 2200,
+      "limit_A": 235,
+      "charge_A": 55,
+      "heat_capacity_J_K": 38000,
+      "cooling_W_K": 33,
+      "ambient_C": 27,
+      "data": "Power.Battery"
+    },
+    "suspension": {
+      "spring_N_m": [
+        82087.5,
+        76625
+      ],
+      "damper_Ns_m": [
+        6000,
+        6100
+      ],
+      "motion_ratio_proxy": [
+        0.6,
+        0.62
+      ],
+      "arb_N_m": [
+        4200,
+        3600
+      ],
+      "bumpstop_N_m": 170000
+    },
+    "aero": {
+      "Cd": 1.0,
+      "Cl": -2.5,
+      "area_m2": 1.2,
+      "rho": 1.225,
+      "front_balance": 0.46
+    },
+    "screen": {
+      "total_kg": 300,
+      "unsprung_kg_each": 12,
+      "inertia_kgm2": [
+        43,
+        192,
+        206
+      ],
+      "wheel_kgm2": 0.6,
+      "rolling": 0.015,
+      "max_brake_Nm": 940,
+      "front_brake_bias": 0.62,
+      "target_slip": 0.11,
+      "tire_k": 306652,
+      "tire_c": 300,
+      "dt_s": 0.002,
+      "logging_Hz": 50,
+      "sensor_seed": 2042
+    },
+    "gates": {
+      "front_zero_Nm": 0.5,
+      "rear_match_Nm": 1.0,
+      "min_rear_peak_Nm": 2,
+      "target_skid_radius_m": 9.125,
+      "path_halfwidth_m": 1.5,
+      "kc_residual_m": 1e-06
+    },
+    "viewer": {
+      "live": true,
+      "first_camera": 1,
+      "refresh_Hz": 20
+    }
+  },
+  "geometry": {
+    "grid": [
+      [
+        -6.0,
+        3.65
+      ],
+      [
+        -13.4,
+        -3.65
+      ],
+      [
+        -20.8,
+        3.65
+      ],
+      [
+        -28.200000000000003,
+        -3.65
+      ],
+      [
+        -35.6,
+        3.65
+      ],
+      [
+        -43.0,
+        -3.65
+      ],
+      [
+        -50.400000000000006,
+        3.65
+      ],
+      [
+        -57.800000000000004,
+        -3.65
+      ]
+    ],
+    "pose": [
+      [
+        -5.9999999063558445,
+        3.65,
+        0.0
+      ],
+      [
+        -13.398823546420626,
+        -3.650845873769305,
+        0.00032225619658314395
+      ],
+      [
+        -20.79597710513686,
+        3.652577021605239,
+        -0.0011016355244025317
+      ],
+      [
+        -28.225301853702398,
+        -3.620703547291913,
+        -0.006949191428044941
+      ],
+      [
+        -35.55915017912201,
+        3.7467583146715073,
+        -0.011088568630936232
+      ],
+      [
+        -43.04748705379017,
+        -3.4603125969761224,
+        -0.013272268613214018
+      ],
+      [
+        -50.349036975635904,
+        3.9414746488859125,
+        -0.013506829099215283
+      ],
+      [
+        -57.84340024012313,
+        -3.260264424826472,
+        -0.012523438757141661
+      ]
+    ],
+    "mass": 300,
+    "iz": 206,
+    "drivers": [
+      {
+        "no": "33",
+        "name": "Aruna",
+        "style": "Hemat energi",
+        "base": "086248",
+        "accent": "C7FF39",
+        "trim": "EEFECF",
+        "limit": 23.8,
+        "ay": 6.45,
+        "braking": 3.2,
+        "pedal": 0.8,
+        "headway": 0.4,
+        "attack": 0.13,
+        "line": 0.24,
+        "look": 5.0,
+        "delay": 0.28
+      },
+      {
+        "no": "12",
+        "name": "Jati",
+        "style": "Rem terlambat",
+        "base": "BE1E34",
+        "accent": "FFE89B",
+        "trim": "F3333D",
+        "limit": 26.15,
+        "ay": 7.1,
+        "braking": 4.45,
+        "pedal": 0.94,
+        "headway": 0.3,
+        "attack": 0.44,
+        "line": 0.36,
+        "look": 4.9,
+        "delay": 0.19
+      },
+      {
+        "no": "24",
+        "name": "Bima",
+        "style": "Defensif",
+        "base": "163CA5",
+        "accent": "A8E4FF",
+        "trim": "4687FF",
+        "limit": 24.7,
+        "ay": 6.85,
+        "braking": 3.55,
+        "pedal": 0.87,
+        "headway": 0.35,
+        "attack": 0.31,
+        "line": 0.56,
+        "look": 5.15,
+        "delay": 0.24
+      },
+      {
+        "no": "55",
+        "name": "Kirana",
+        "style": "Apex awal",
+        "base": "F96D0B",
+        "accent": "183651",
+        "trim": "FBCE43",
+        "limit": 25.7,
+        "ay": 7.25,
+        "braking": 3.85,
+        "pedal": 0.92,
+        "headway": 0.3,
+        "attack": 0.48,
+        "line": 0.74,
+        "look": 5.7,
+        "delay": 0.2
+      },
+      {
+        "no": "07",
+        "name": "Sena",
+        "style": "Halus",
+        "base": "862DA4",
+        "accent": "FEB4EB",
+        "trim": "CF40E1",
+        "limit": 25.8,
+        "ay": 7.3,
+        "braking": 3.65,
+        "pedal": 0.89,
+        "headway": 0.39,
+        "attack": 0.32,
+        "line": 0.33,
+        "look": 6.0,
+        "delay": 0.3
+      },
+      {
+        "no": "01",
+        "name": "Aksa",
+        "style": "A* adaptif",
+        "base": "0B2152",
+        "accent": "FFD330",
+        "trim": "F22435",
+        "limit": 28.65,
+        "ay": 7.75,
+        "braking": 4.2,
+        "pedal": 1.0,
+        "headway": 0.24,
+        "attack": 1.0,
+        "line": 0.44,
+        "look": 5.3,
+        "delay": 0.15,
+        "planner": "astar"
+      },
+      {
+        "no": "86",
+        "name": "Lintang",
+        "style": "Agresif",
+        "base": "087C8C",
+        "accent": "B4FFEF",
+        "trim": "11DDCE",
+        "limit": 28.0,
+        "ay": 7.45,
+        "braking": 4.3,
+        "pedal": 0.99,
+        "headway": 0.27,
+        "attack": 0.88,
+        "line": 0.41,
+        "look": 5.05,
+        "delay": 0.23
+      },
+      {
+        "no": "19",
+        "name": "Damar",
+        "style": "Keluar cepat",
+        "base": "D9E3EB",
+        "accent": "F85470",
+        "trim": "1B2535",
+        "limit": 27.1,
+        "ay": 7.0,
+        "braking": 3.6,
+        "pedal": 0.97,
+        "headway": 0.32,
+        "attack": 0.6,
+        "line": 0.2,
+        "look": 5.35,
+        "delay": 0.22
+      }
+    ],
+    "length_m": 4570.381270341024,
+    "radius": 0.23323,
+    "track": [
+      1.238,
+      1.15
+    ],
+    "front": 0.8,
+    "base": 1.53
+  }
+}

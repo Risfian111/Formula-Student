@@ -1,0 +1,986 @@
+{
+  "method": "Numerical / factorial study",
+  "scenario": "ATTACK",
+  "status": "finished",
+  "condition": "wet",
+  "timing": {
+    "steps": 26743,
+    "wall_s": 294.7615462440001,
+    "mean_ms": 10.984500787159606,
+    "p95_ms": 33.23110499991344,
+    "max_ms": 161.75471799988372,
+    "over_20ms": 2252,
+    "scope": "Python controller and tyre computation. Excludes pipe wait and external solver."
+  },
+  "frames": 5350,
+  "duration_s": 534.84,
+  "sample_s": 0.1,
+  "dt_s": 0.002,
+  "step_m": 55.0,
+  "lanes_m": [
+    -3.65,
+    0.0,
+    3.65
+  ],
+  "points": 9141,
+  "length_m": 4570.381270341024,
+  "laps": 2,
+  "contact_samples": 0,
+  "min_sat_m": 1.9907118679990043,
+  "closest": [
+    379.66,
+    "33",
+    "19"
+  ],
+  "min_center_margin_m": 1.7417685934808413,
+  "residual": {
+    "x_m": 0.0,
+    "y_m": 0.0,
+    "yaw_rad": 0.0,
+    "vx_mps": 0.0,
+    "vy_mps": 0.0,
+    "yaw_rate_radps": 0.0
+  },
+  "maxSensorPredictionDifference": 0.0,
+  "maxDragReduction_pct": 15.807434842664293,
+  "maxTyre_C": 65.49767603474716,
+  "maxWear": 0.18157545089533358,
+  "avoidanceSamples": 0,
+  "drivers": [
+    {
+      "no": "33",
+      "name": "Aruna",
+      "style": "Hemat energi",
+      "base": "086248",
+      "accent": "C7FF39",
+      "trim": "EEFECF",
+      "limit": 23.8,
+      "ay": 6.45,
+      "braking": 3.2,
+      "pedal": 0.8,
+      "headway": 0.4,
+      "attack": 0.13,
+      "line": 0.24,
+      "look": 5.0,
+      "delay": 0.28
+    },
+    {
+      "no": "12",
+      "name": "Jati",
+      "style": "Rem terlambat",
+      "base": "BE1E34",
+      "accent": "FFE89B",
+      "trim": "F3333D",
+      "limit": 26.15,
+      "ay": 7.1,
+      "braking": 4.45,
+      "pedal": 0.94,
+      "headway": 0.3,
+      "attack": 0.44,
+      "line": 0.36,
+      "look": 4.9,
+      "delay": 0.19
+    },
+    {
+      "no": "24",
+      "name": "Bima",
+      "style": "Defensif",
+      "base": "163CA5",
+      "accent": "A8E4FF",
+      "trim": "4687FF",
+      "limit": 24.7,
+      "ay": 6.85,
+      "braking": 3.55,
+      "pedal": 0.87,
+      "headway": 0.35,
+      "attack": 0.31,
+      "line": 0.56,
+      "look": 5.15,
+      "delay": 0.24
+    },
+    {
+      "no": "55",
+      "name": "Kirana",
+      "style": "Apex awal",
+      "base": "F96D0B",
+      "accent": "183651",
+      "trim": "FBCE43",
+      "limit": 25.7,
+      "ay": 7.25,
+      "braking": 3.85,
+      "pedal": 0.92,
+      "headway": 0.3,
+      "attack": 0.48,
+      "line": 0.74,
+      "look": 5.7,
+      "delay": 0.2
+    },
+    {
+      "no": "07",
+      "name": "Sena",
+      "style": "Halus",
+      "base": "862DA4",
+      "accent": "FEB4EB",
+      "trim": "CF40E1",
+      "limit": 25.8,
+      "ay": 7.3,
+      "braking": 3.65,
+      "pedal": 0.89,
+      "headway": 0.39,
+      "attack": 0.32,
+      "line": 0.33,
+      "look": 6.0,
+      "delay": 0.3
+    },
+    {
+      "no": "01",
+      "name": "Aksa",
+      "style": "A* adaptif",
+      "base": "0B2152",
+      "accent": "FFD330",
+      "trim": "F22435",
+      "limit": 28.65,
+      "ay": 7.75,
+      "braking": 4.2,
+      "pedal": 1.0,
+      "headway": 0.24,
+      "attack": 1.0,
+      "line": 0.44,
+      "look": 5.3,
+      "delay": 0.15,
+      "planner": "astar"
+    },
+    {
+      "no": "86",
+      "name": "Lintang",
+      "style": "Agresif",
+      "base": "087C8C",
+      "accent": "B4FFEF",
+      "trim": "11DDCE",
+      "limit": 28.0,
+      "ay": 7.45,
+      "braking": 4.3,
+      "pedal": 0.99,
+      "headway": 0.27,
+      "attack": 0.88,
+      "line": 0.41,
+      "look": 5.05,
+      "delay": 0.23
+    },
+    {
+      "no": "19",
+      "name": "Damar",
+      "style": "Keluar cepat",
+      "base": "D9E3EB",
+      "accent": "F85470",
+      "trim": "1B2535",
+      "limit": 27.1,
+      "ay": 7.0,
+      "braking": 3.6,
+      "pedal": 0.97,
+      "headway": 0.32,
+      "attack": 0.6,
+      "line": 0.2,
+      "look": 5.35,
+      "delay": 0.22
+    }
+  ],
+  "planner": "01",
+  "plans": 1337,
+  "fallbacks": 43,
+  "audit_dijkstra": 1337,
+  "audit_expanded": 21305,
+  "events": [
+    {
+      "time_s": 5.2,
+      "car": "12",
+      "other": "33",
+      "position": 1,
+      "context": "track"
+    },
+    {
+      "time_s": 5.68,
+      "car": "55",
+      "other": "24",
+      "position": 3,
+      "context": "track"
+    },
+    {
+      "time_s": 5.78,
+      "car": "01",
+      "other": "07",
+      "position": 5,
+      "context": "track"
+    },
+    {
+      "time_s": 6.54,
+      "car": "19",
+      "other": "86",
+      "position": 7,
+      "context": "track"
+    },
+    {
+      "time_s": 11.0,
+      "car": "01",
+      "other": "24",
+      "position": 4,
+      "context": "track"
+    },
+    {
+      "time_s": 12.32,
+      "car": "19",
+      "other": "07",
+      "position": 6,
+      "context": "track"
+    },
+    {
+      "time_s": 13.88,
+      "car": "86",
+      "other": "07",
+      "position": 7,
+      "context": "track"
+    },
+    {
+      "time_s": 17.14,
+      "car": "55",
+      "other": "33",
+      "position": 2,
+      "context": "track"
+    },
+    {
+      "time_s": 17.7,
+      "car": "01",
+      "other": "33",
+      "position": 3,
+      "context": "track"
+    },
+    {
+      "time_s": 18.82,
+      "car": "19",
+      "other": "24",
+      "position": 5,
+      "context": "track"
+    },
+    {
+      "time_s": 18.96,
+      "car": "86",
+      "other": "24",
+      "position": 6,
+      "context": "track"
+    },
+    {
+      "time_s": 25.740000000000002,
+      "car": "01",
+      "other": "55",
+      "position": 2,
+      "context": "track"
+    },
+    {
+      "time_s": 29.26,
+      "car": "19",
+      "other": "33",
+      "position": 4,
+      "context": "track"
+    },
+    {
+      "time_s": 29.44,
+      "car": "86",
+      "other": "33",
+      "position": 5,
+      "context": "track"
+    },
+    {
+      "time_s": 32.46,
+      "car": "86",
+      "other": "19",
+      "position": 4,
+      "context": "track"
+    },
+    {
+      "time_s": 54.78,
+      "car": "24",
+      "other": "33",
+      "position": 6,
+      "context": "track"
+    },
+    {
+      "time_s": 67.46000000000001,
+      "car": "86",
+      "other": "55",
+      "position": 3,
+      "context": "track"
+    },
+    {
+      "time_s": 68.32000000000001,
+      "car": "01",
+      "other": "12",
+      "position": 1,
+      "context": "track"
+    },
+    {
+      "time_s": 98.0,
+      "car": "86",
+      "other": "12",
+      "position": 2,
+      "context": "track"
+    },
+    {
+      "time_s": 106.14,
+      "car": "12",
+      "other": "86",
+      "position": 2,
+      "context": "track"
+    },
+    {
+      "time_s": 116.9,
+      "car": "07",
+      "other": "33",
+      "position": 7,
+      "context": "track"
+    },
+    {
+      "time_s": 153.16,
+      "car": "86",
+      "other": "12",
+      "position": 2,
+      "context": "track"
+    },
+    {
+      "time_s": 160.22,
+      "car": "12",
+      "other": "86",
+      "position": 2,
+      "context": "track"
+    },
+    {
+      "time_s": 171.24,
+      "car": "86",
+      "other": "12",
+      "position": 2,
+      "context": "track"
+    },
+    {
+      "time_s": 183.20000000000002,
+      "car": "12",
+      "other": "86",
+      "position": 2,
+      "context": "track"
+    },
+    {
+      "time_s": 194.58,
+      "car": "86",
+      "other": "12",
+      "position": 2,
+      "context": "track"
+    },
+    {
+      "time_s": 238.70000000000002,
+      "car": "86",
+      "other": "01",
+      "position": 1,
+      "context": "pit"
+    },
+    {
+      "time_s": 240.66,
+      "car": "12",
+      "other": "01",
+      "position": 2,
+      "context": "pit"
+    },
+    {
+      "time_s": 245.02,
+      "car": "55",
+      "other": "01",
+      "position": 3,
+      "context": "pit"
+    },
+    {
+      "time_s": 254.62,
+      "car": "07",
+      "other": "24",
+      "position": 6,
+      "context": "pit"
+    },
+    {
+      "time_s": 258.7,
+      "car": "07",
+      "other": "19",
+      "position": 5,
+      "context": "pit"
+    },
+    {
+      "time_s": 263.22,
+      "car": "33",
+      "other": "24",
+      "position": 7,
+      "context": "pit"
+    },
+    {
+      "time_s": 264.04,
+      "car": "07",
+      "other": "01",
+      "position": 4,
+      "context": "pit"
+    },
+    {
+      "time_s": 266.58,
+      "car": "33",
+      "other": "19",
+      "position": 6,
+      "context": "pit"
+    },
+    {
+      "time_s": 325.98,
+      "car": "01",
+      "other": "07",
+      "position": 4,
+      "context": "track"
+    },
+    {
+      "time_s": 381.88,
+      "car": "19",
+      "other": "33",
+      "position": 6,
+      "context": "track"
+    }
+  ],
+  "all_finished": true,
+  "results": [
+    {
+      "no": "86",
+      "finish_s": 475.38578086404243,
+      "lap_crossings": [
+        240.84247792127866,
+        475.38578086404243
+      ],
+      "net_Wh": 1709.762458778425,
+      "changes": 2,
+      "passes": 10,
+      "track_passes": 9,
+      "pit_passes": 1,
+      "peak_kmh": 97.63352503750033,
+      "front_Nm": 0.0,
+      "wheel_unload": {
+        "FL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "FR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        }
+      },
+      "ttc_s": 4.769441673017588,
+      "peaks": {
+        "peak_forward_Nm": 192.06000000000003,
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "max_util": 0.9025412435307243,
+        "peak_discharge_A": 180.83141984150623,
+        "peak_charge_A": 8.797489087039724,
+        "peak_jounce_mm": 17.173839700559345,
+        "peak_rebound_mm": 6.065520152938093,
+        "min_contact_N": 495.21981222205943,
+        "peak_roll_deg": 0.5859215451050054,
+        "peak_motor_C": 48.2938293421452,
+        "peak_speed_kmh": 97.63352503750033,
+        "peak_batt_C": 28.90050058882886,
+        "peak_power_kW": 50.30272131292149,
+        "max_ay_g": 0.6447932692408496,
+        "peak_rear_Nm": 192.06000000000003,
+        "energy_error_W": 1.4551915228366852e-11
+      },
+      "peak_time_s": {
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "peak_rear_Nm": 0.278,
+        "peak_forward_Nm": 0.278
+      },
+      "accel_requested": true,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7736031060672897,
+      "stops": 0
+    },
+    {
+      "no": "12",
+      "finish_s": 480.5311302766696,
+      "lap_crossings": [
+        242.17476377360063,
+        480.5311302766696
+      ],
+      "net_Wh": 1575.2403288190226,
+      "changes": 0,
+      "passes": 5,
+      "track_passes": 4,
+      "pit_passes": 1,
+      "peak_kmh": 91.21214046385501,
+      "front_Nm": 0.0,
+      "wheel_unload": {
+        "FL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "FR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        }
+      },
+      "ttc_s": null,
+      "peaks": {
+        "peak_forward_Nm": 182.36,
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "max_util": 0.8715228680670026,
+        "peak_discharge_A": 158.91972554708295,
+        "peak_charge_A": 8.282250765705646,
+        "peak_jounce_mm": 15.884381497003657,
+        "peak_rebound_mm": 6.11206891869432,
+        "min_contact_N": 497.28294665568376,
+        "peak_roll_deg": 0.5833383929922925,
+        "peak_motor_C": 45.3715281907223,
+        "peak_speed_kmh": 91.21214046385501,
+        "peak_batt_C": 28.48893309228636,
+        "peak_power_kW": 44.35784245962865,
+        "max_ay_g": 0.6142338295338808,
+        "peak_rear_Nm": 182.36,
+        "energy_error_W": 1.4551915228366852e-11
+      },
+      "peak_time_s": {
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "peak_rear_Nm": 0.24,
+        "peak_forward_Nm": 0.24
+      },
+      "accel_requested": true,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7757298511640878,
+      "stops": 0
+    },
+    {
+      "no": "55",
+      "finish_s": 486.5767243770169,
+      "lap_crossings": [
+        245.96650244974361,
+        486.5767243770169
+      ],
+      "net_Wh": 1492.42215437987,
+      "changes": 0,
+      "passes": 3,
+      "track_passes": 2,
+      "pit_passes": 1,
+      "peak_kmh": 90.01230291811943,
+      "front_Nm": 0.0,
+      "wheel_unload": {
+        "FL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "FR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        }
+      },
+      "ttc_s": 3.845748604004881,
+      "peaks": {
+        "peak_forward_Nm": 178.48000000000002,
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "max_util": 0.8637831213238303,
+        "peak_discharge_A": 152.49613631635037,
+        "peak_charge_A": 7.653047456910502,
+        "peak_jounce_mm": 15.709078097725676,
+        "peak_rebound_mm": 6.076067876755236,
+        "min_contact_N": 493.93675884243146,
+        "peak_roll_deg": 0.5845291606570633,
+        "peak_motor_C": 44.02808982535568,
+        "peak_speed_kmh": 90.01230291811943,
+        "peak_batt_C": 28.30572393061816,
+        "peak_power_kW": 42.59183410373059,
+        "max_ay_g": 0.5905897175972102,
+        "peak_rear_Nm": 178.48000000000002,
+        "energy_error_W": 1.4551915228366852e-11
+      },
+      "peak_time_s": {
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "peak_rear_Nm": 0.234,
+        "peak_forward_Nm": 0.234
+      },
+      "accel_requested": true,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7770230691084329,
+      "stops": 0
+    },
+    {
+      "no": "01",
+      "finish_s": 491.81853204014953,
+      "lap_crossings": [
+        252.71741170449178,
+        491.81853204014953
+      ],
+      "net_Wh": 1696.827011314538,
+      "changes": 4,
+      "passes": 6,
+      "track_passes": 6,
+      "pit_passes": 0,
+      "peak_kmh": 99.65639783400118,
+      "front_Nm": 0.0,
+      "wheel_unload": {
+        "FL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "FR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        }
+      },
+      "ttc_s": 18.995100871906267,
+      "peaks": {
+        "peak_forward_Nm": 194.00000000000003,
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "max_util": 0.9226401553261477,
+        "peak_discharge_A": 187.5659220245965,
+        "peak_charge_A": 8.637292874366569,
+        "peak_jounce_mm": 18.039277848051825,
+        "peak_rebound_mm": 5.32917943438681,
+        "min_contact_N": 491.05720011090364,
+        "peak_roll_deg": 0.5619591118165578,
+        "peak_motor_C": 49.47543949220696,
+        "peak_speed_kmh": 99.65639783400118,
+        "peak_batt_C": 28.892191146355298,
+        "peak_power_kW": 52.07893151240222,
+        "max_ay_g": 0.6016007035875146,
+        "peak_rear_Nm": 194.00000000000003,
+        "energy_error_W": 1.4551915228366852e-11
+      },
+      "peak_time_s": {
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "peak_rear_Nm": 0.162,
+        "peak_forward_Nm": 0.162
+      },
+      "accel_requested": true,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7737927265575739,
+      "stops": 1
+    },
+    {
+      "no": "07",
+      "finish_s": 500.62002350793955,
+      "lap_crossings": [
+        258.9860587751861,
+        500.62002350793955
+      ],
+      "net_Wh": 1424.2356634289824,
+      "changes": 2,
+      "passes": 4,
+      "track_passes": 1,
+      "pit_passes": 3,
+      "peak_kmh": 90.28019944119953,
+      "front_Nm": 0.0,
+      "wheel_unload": {
+        "FL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "FR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        }
+      },
+      "ttc_s": 4.624501861106995,
+      "peaks": {
+        "peak_forward_Nm": 172.66000000000003,
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "max_util": 0.8600194849860138,
+        "peak_discharge_A": 147.66994683034216,
+        "peak_charge_A": 7.741661320331406,
+        "peak_jounce_mm": 15.605355916115043,
+        "peak_rebound_mm": 5.734816085427343,
+        "min_contact_N": 502.6082859028727,
+        "peak_roll_deg": 0.5778784579064944,
+        "peak_motor_C": 43.61328569780523,
+        "peak_speed_kmh": 90.28019944119953,
+        "peak_batt_C": 28.199656592169912,
+        "peak_power_kW": 41.34730165984997,
+        "max_ay_g": 0.5966349293398939,
+        "peak_rear_Nm": 172.66000000000003,
+        "energy_error_W": 1.4551915228366852e-11
+      },
+      "peak_time_s": {
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "peak_rear_Nm": 0.314,
+        "peak_forward_Nm": 0.314
+      },
+      "accel_requested": true,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7780842636745773,
+      "stops": 0
+    },
+    {
+      "no": "19",
+      "finish_s": 516.7959135559589,
+      "lap_crossings": [
+        264.2798986131817,
+        516.7959135559589
+      ],
+      "net_Wh": 1496.2408799497869,
+      "changes": 2,
+      "passes": 5,
+      "track_passes": 5,
+      "pit_passes": 0,
+      "peak_kmh": 94.6741730441998,
+      "front_Nm": 0.0,
+      "wheel_unload": {
+        "FL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "FR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        }
+      },
+      "ttc_s": 4.428964331799336,
+      "peaks": {
+        "peak_forward_Nm": 188.18000000000004,
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "max_util": 0.9012291144716704,
+        "peak_discharge_A": 170.49837763780351,
+        "peak_charge_A": 6.698828249471427,
+        "peak_jounce_mm": 16.36389426396151,
+        "peak_rebound_mm": 5.699987088919861,
+        "min_contact_N": 496.05453751378906,
+        "peak_roll_deg": 0.5869828868815605,
+        "peak_motor_C": 46.34235803635357,
+        "peak_speed_kmh": 94.6741730441998,
+        "peak_batt_C": 28.36239658871819,
+        "peak_power_kW": 47.55496522896787,
+        "max_ay_g": 0.5646674762267512,
+        "peak_rear_Nm": 188.18000000000004,
+        "energy_error_W": 1.4551915228366852e-11
+      },
+      "peak_time_s": {
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "peak_rear_Nm": 0.228,
+        "peak_forward_Nm": 0.228
+      },
+      "accel_requested": true,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7769407650988516,
+      "stops": 1
+    },
+    {
+      "no": "33",
+      "finish_s": 526.8617400276686,
+      "lap_crossings": [
+        265.30031926415353,
+        526.8617400276686
+      ],
+      "net_Wh": 1309.9874626920873,
+      "changes": 0,
+      "passes": 2,
+      "track_passes": 0,
+      "pit_passes": 2,
+      "peak_kmh": 83.28882291163957,
+      "front_Nm": 0.0,
+      "wheel_unload": {
+        "FL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "FR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        }
+      },
+      "ttc_s": 6.134839623513803,
+      "peaks": {
+        "peak_forward_Nm": 155.20000000000002,
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "max_util": 0.7667237988865115,
+        "peak_discharge_A": 122.02964411772572,
+        "peak_charge_A": 6.729193557673929,
+        "peak_jounce_mm": 13.660517628894612,
+        "peak_rebound_mm": 5.227440611408916,
+        "min_contact_N": 525.6811012981871,
+        "peak_roll_deg": 0.5979581032375613,
+        "peak_motor_C": 41.03232671428937,
+        "peak_speed_kmh": 83.28882291163957,
+        "peak_batt_C": 27.841039964085113,
+        "peak_power_kW": 34.31890407712007,
+        "max_ay_g": 0.5443294319350046,
+        "peak_rear_Nm": 155.20000000000002,
+        "energy_error_W": 7.275957614183426e-12
+      },
+      "peak_time_s": {
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "peak_rear_Nm": 0.294,
+        "peak_forward_Nm": 0.294
+      },
+      "accel_requested": true,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7798809186207771,
+      "stops": 0
+    },
+    {
+      "no": "24",
+      "finish_s": 534.8394557351231,
+      "lap_crossings": [
+        273.50235830997724,
+        534.8394557351231
+      ],
+      "net_Wh": 1358.9155371609663,
+      "changes": 1,
+      "passes": 1,
+      "track_passes": 1,
+      "pit_passes": 0,
+      "peak_kmh": 86.57360520610543,
+      "front_Nm": 0.0,
+      "wheel_unload": {
+        "FL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "FR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RL": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        },
+        "RR": {
+          "count": 0,
+          "longest_ms": 0.0,
+          "first_s": null
+        }
+      },
+      "ttc_s": 5.468941398697028,
+      "peaks": {
+        "peak_forward_Nm": 168.78000000000003,
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "max_util": 0.8313162481449771,
+        "peak_discharge_A": 137.62752196025446,
+        "peak_charge_A": 7.210891712841305,
+        "peak_jounce_mm": 14.782376253611734,
+        "peak_rebound_mm": 5.580047612079768,
+        "min_contact_N": 512.7902461477058,
+        "peak_roll_deg": 0.5920464171850984,
+        "peak_motor_C": 42.01679289940784,
+        "peak_speed_kmh": 86.57360520610543,
+        "peak_batt_C": 27.946323348923077,
+        "peak_power_kW": 38.64568972455576,
+        "max_ay_g": 0.5864101209017614,
+        "peak_rear_Nm": 168.78000000000003,
+        "energy_error_W": 1.4551915228366852e-11
+      },
+      "peak_time_s": {
+        "front_drive_Nm": 0.0,
+        "rear_mismatch_Nm": 0.0,
+        "peak_rear_Nm": 0.262,
+        "peak_forward_Nm": 0.262
+      },
+      "accel_requested": true,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7791113650474347,
+      "stops": 1
+    }
+  ]
+}
