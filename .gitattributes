@@ -1,0 +1,11 @@
+# Keep checksums reproducible on a Windows checkout, including files that use CRLF.
+* -text
+*.mat binary
+*.slx binary
+*.zip binary
+*.glb binary
+*.png binary
+*.STL binary
+*.stl binary
+*.deflate binary
+*.gz binary
