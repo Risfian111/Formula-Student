@@ -1,0 +1,9 @@
+{
+  "train": "daq.csv",
+  "vehicle": "01",
+  "sha256": "c8a8779588ec08366bf0708c193286cec8f08f70a84eceb529b0cf895d8c08cb",
+  "scale_R0": 0.9978430695202225,
+  "bias_V": -0.003587676830198866,
+  "samples_A": 646,
+  "discarded_A": 2
+}

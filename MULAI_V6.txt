@@ -1,0 +1,69 @@
+FORMULALAB  /  FS01 V6  /  MATLAB R2025b
+23 Desember 2026
+
+PASANG
+
+Untuk klon GitHub, langsung ke bagian MULAI DI MATLAB COMMAND WINDOW.
+Langkah ekstraksi di bawah berlaku untuk paket ZIP rilis.
+
+Sudah punya V3, V4 atau V5 lengkap?
+Ekstrak FormulaLab_V6_Update.zip langsung ke folder yang berisi FS01.json
+dan START_FS.m. File START_V6.m dan folder V6 harus berada di sebelahnya.
+Folder lama tetap dipakai. Jika pernah mengedit V6 sendiri, cadangkan dulu.
+
+Untuk instalasi baru, ekstrak FormulaLab_FS01_V6_R2025b.zip ke lokasi kosong.
+Masuk ke FormulaLab. Paket ini memuat proyek dasar V3 dan revisi V6 sekaligus.
+Gunakan satu paket saja. V4 dan V5 tetap tersedia sebagai arsip terpisah.
+
+MULAI DI MATLAB COMMAND WINDOW
+
+% Buka folder klon yang berisi START_V6.m sebagai Current Folder.
+assert(isfile('START_V6.m'), 'Pilih folder utama Formula-Student')
+rehash
+which START_V6 -all
+v = START_V6('VERIFY');
+cek = START_V6('CHECK');
+r = START_V6('START','SL');
+disp(r.checks)
+
+Jika readyMB dan r.checks.passed bernilai 1, coba versi fisik.
+r = START_V6('START','LITE');
+r = START_V6('START','MB');
+
+Untuk membuka Simulink dua lap, jalankan perintah berikut dan klik Run.
+b = START_V6('BUILD');
+
+Untuk membangun dan menjalankan dua lap sekaligus, gunakan satu perintah.
+r = START_V6('RACE');
+
+Untuk memeriksa seluruh integrasi di MATLAB R2025b, buka sesi baru dan
+pastikan sm_car tertutup. Proses ini menjalankan beberapa simulasi.
+q = START_V6('QUALIFY');
+disp(q.folder)
+
+TANPA SIMULINK
+
+START_V6('WEB')      Replay 3D bawaan, 8 mobil di Hockenheim F
+START_V6('STUDY')    Perbandingan 12 sesi dua lap
+START_V6('LAB')      Uji penghubung numerik, kesalahan buatan, DAQ dan CAN
+START_V6('TWIN')     Dasbor baterai dan galat terhadap referensi contoh
+START_V6('GEOMETRY') Uji numerik kemudi, ban, dan permukaan
+START_V6('START','PY')    Hitung start 25 detik tanpa Simulink
+START_V6('RACE','PY')     Hitung dua lap tanpa Simulink
+
+Tanpa MATLAB, buka V6/Grid06.html atau V6/reference/Study.html dari disk
+dengan Chrome atau Edge. Unduh file HTML dahulu jika dibuka dari Drive.
+
+KEBUTUHAN DAN BATAS UJI
+
+Gunakan Python 3.10 atau lebih baru. Di Command Prompt cek py -3 --version.
+Jika perlu, jalankan setenv('FS6_PYTHON','C:\lokasi\python.exe') di MATLAB.
+Mode SL memerlukan Simulink. LITE dan MB juga memakai Simscape Multibody.
+SOLO dan HYBRID memerlukan dependensi template kendaraan lengkap.
+Jangan menambahkan seluruh arsip melalui addpath(genpath(...)).
+Nama START_FS, START_V4, START_V5 tetap memanggil versi masing-masing.
+
+Data contoh merupakan simulasi numerik. MATLAB R2025b, solver fisik,
+mobil nyata dan impor Unreal masih perlu diuji. Jika terjadi kesalahan,
+buka work/Grid6_*/ERROR.txt, results/FS6_*/checks.json atau qualification.json.
+Rincian ada di V6/README.md dan V6/docs/HASIL_UJI.md.

@@ -1,0 +1,2 @@
+Corner,AssumedSupport_N,NaturalLength_mm,LoadedWheelZRelativeChassis_mm,ErrorFromNominalPose_mm,LoadedMinusZeroSupportZ_mm,DeltaDirectCoiloverForce_N,HoldDrift_mmps,LateralShiftFromBaseline_mm,CalibrationStatus
+FR,1417.0545,317.230638375557,15.0934671475716,0.0934671475716353,30.2598419012627,2435.97724426992,3.58463259075847e-11,3.47436745632748,ESTIMATE ONLY

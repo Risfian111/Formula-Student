@@ -1,0 +1,12 @@
+Metric,Value,Unit
+Max V14M static error,0.00124409498976163,mm
+Max V14M drift,3.45204155856038e-05,mm/s
+Min V14N wheel rate,49.6238862453692,N/mm
+Max V14N wheel rate,51.2567113299562,N/mm
+Max V14P |camber delta|,0.259556729541716,deg
+Max V14P |toe delta|,0.000687416260894696,deg
+Max V14P differential hold drift,2.15218855253888,mm/s
+Max V14P other-corner response,0.149286719440938,mm
+Minimum soft-stop travel reduction,0.983048822963639,mm
+Max stop penetration past 20 mm,0.98408389152867,mm
+Worst rear AABB screened side gap,-42.7001140358711,mm

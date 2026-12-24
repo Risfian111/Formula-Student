@@ -1,0 +1,22 @@
+component OpenDiff
+% OpenDiff
+% Ideal equal torque differential. C is the traction motor shaft.
+% Identical final gear ratios on both sides are enforced by the builder.
+nodes
+    C = foundation.mechanical.rotational.rotational; % C:left
+    L = foundation.mechanical.rotational.rotational; % L:right
+    R = foundation.mechanical.rotational.rotational; % R:right
+end
+variables (Access=private)
+    tL = {0,'N*m'};
+    tR = {0,'N*m'};
+end
+branches
+    tL : C.t -> L.t;
+    tR : C.t -> R.t;
+end
+equations
+    2*C.w == L.w + R.w;
+    tL == tR;
+end
+end

@@ -1,0 +1,23 @@
+PASS embedded grid and runner, eight profiles, times and planner log.
+PASS play/pause, A* overlay, overtakes, seek, all cameras and drivers, finish. DOM/GL call recorder, no browser.
+b'OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1'
+0
+50
+100
+150
+200
+250
+300
+350
+400
+450
+500
+PASS 550 frames
+[STREAM]
+codec_name=h264
+width=1280
+height=720
+r_frame_rate=25/1
+duration=22.000000
+nb_frames=550
+[/STREAM]

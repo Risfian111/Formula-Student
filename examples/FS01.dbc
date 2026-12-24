@@ -1,0 +1,38 @@
+VERSION "FS01 Offline reference"
+
+NS_ :
+
+BS_:
+
+BU_: VirtualDAQ Analysis
+
+BO_ 1296 Dynamics: 8 VirtualDAQ
+ SG_ Speed : 0|16@1- (0.01,0) [-327.68|327.67] "km/h" Analysis
+ SG_ Ax : 16|16@1- (0.001,0) [-32.768|32.767] "g" Analysis
+ SG_ Ay : 32|16@1- (0.001,0) [-32.768|32.767] "g" Analysis
+ SG_ YawRate : 48|16@1- (0.01,0) [-327.68|327.67] "deg/s" Analysis
+
+BO_ 1297 EV: 8 VirtualDAQ
+ SG_ Voltage : 0|16@1- (0.01,0) [-327.68|327.67] "V" Analysis
+ SG_ Current : 16|16@1- (0.01,0) [-327.68|327.67] "A" Analysis
+ SG_ SOC : 32|16@1- (0.01,0) [-327.68|327.67] "%" Analysis
+ SG_ MotorTemp : 48|16@1- (0.01,0) [-327.68|327.67] "degC" Analysis
+
+BO_ 1298 WheelSpeed: 8 VirtualDAQ
+ SG_ FLSpeed : 0|16@1- (1,0) [-32768|32767] "rpm" Analysis
+ SG_ FRSpeed : 16|16@1- (1,0) [-32768|32767] "rpm" Analysis
+ SG_ RLSpeed : 32|16@1- (1,0) [-32768|32767] "rpm" Analysis
+ SG_ RRSpeed : 48|16@1- (1,0) [-32768|32767] "rpm" Analysis
+
+BO_ 1299 WheelTravel: 8 VirtualDAQ
+ SG_ FLTravel : 0|16@1- (0.01,0) [-327.68|327.67] "mm" Analysis
+ SG_ FRTravel : 16|16@1- (0.01,0) [-327.68|327.67] "mm" Analysis
+ SG_ RLTravel : 32|16@1- (0.01,0) [-327.68|327.67] "mm" Analysis
+ SG_ RRTravel : 48|16@1- (0.01,0) [-327.68|327.67] "mm" Analysis
+
+BO_ 1300 Drive: 8 VirtualDAQ
+ SG_ Rack : 0|16@1- (0.01,0) [-327.68|327.67] "mm" Analysis
+ SG_ RearLeft : 16|16@1- (0.01,0) [-327.68|327.67] "Nm" Analysis
+ SG_ RearRight : 32|16@1- (0.01,0) [-327.68|327.67] "Nm" Analysis
+ SG_ PackTemp : 48|16@1- (0.01,0) [-327.68|327.67] "degC" Analysis
+

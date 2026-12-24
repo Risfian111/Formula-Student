@@ -1,0 +1,7 @@
+{
+  "car": "01",
+  "source": "FS01 vector sampled at 20 ms. Other vehicles use 2 ms substeps.",
+  "unavailable": "Zero placeholders for hero only in grid.csv: aero, wrench, tire temperature, wear, travel, grip, braking torque, requested torque, motor and pack temperatures, road height, rack and normal loads. Use sm_car_log.csv for measurements.",
+  "contact": "Opponents react. Contact wrench not applied to sm_car.",
+  "sensors": "Predictor residual checks exclude the external car."
+}

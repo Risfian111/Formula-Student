@@ -1,0 +1,2 @@
+PASS embedded grid and runner, eight profiles, times and planner log.
+PASS play/pause, A* overlay, overtakes, seek, all cameras and drivers, finish. DOM/GL call recorder, no browser.

@@ -1,0 +1,9 @@
+Numerical independent reimplementation check (SciPy Radau ODE, not MATLAB):
+  14-state nonlinear F1 prototype: completed 60 s; finite states.
+  60 s open-loop maximum vx: 74.9997 m/s (270.0 km/h); not real F1 predicted speed.
+  Tuned Hockenheim centerline controller: completed 180 s integration;
+  maximum vx 31.869 m/s; median nearest-centerline error 3.89 m;
+  90th percentile error 5.15 m; worst 13.06 m (some off-track segments),
+  one nearest-point index wrap observed (prototype full-lap progression).
+  Parameters and results are SIMULATED, not measured or validated by MathWorks.
+  The MATLAB Simulink model and Unreal setup require execution on the user's R2025b computer.

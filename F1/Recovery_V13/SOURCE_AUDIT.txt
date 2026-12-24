@@ -1,0 +1,21 @@
+Source evidence inspected from user's uploaded archive:
+- Patch_F1_RedBull_MATLAB_R2025b(1).zip
+- project: Official_Base_R2025b/Formula-Student-Vehicle-Simscape-25.2.4.12/sm_car.slx
+- inside system_root.xml: Visualization block SID 85
+- inside system_85.xml: Data for Unreal block SID 1793; input buses DrvBus and VehBus
+- inside system_1793.xml: available bus outputs:
+    World.x, World.y, World.z (virtual bus)
+    World.aRoll, World.aPitch, World.aYaw (virtual bus)
+    Chassis.WhlL1.n, Chassis.WhlR1.n, Chassis.WhlL2.n, Chassis.WhlR2.n
+    Chassis.WhlL1.aCamber, Chassis.WhlR1.aCamber, Chassis.WhlL2.aCamber, Chassis.WhlR2.aCamber
+    Driver.aSteerWheel
+- Input vector selected by V13 from VehBus: 14 double values, via Bus Selector -> Mux.
+- Driver.aSteerWheel selected from DrvBus.
+- V13 passive S-function: 14+1 inputs, one terminated diagnostic output, sample time 0.1 seconds.
+
+The following are NOT yet validated:
+- R2025b Simulink compilation in the user's local installation;
+- coordinate-frame matching between sm_car and V12 assets;
+- the precise units of wheel rate `n` in the chosen sm_car variant;
+- dynamically correct F1 wheelbase, masses, suspension and tire parameters;
+- Unreal Engine integration.

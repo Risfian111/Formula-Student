@@ -1,0 +1,18 @@
+% Install (from extracted V13 directory)
+INSTALL_F1_HYBRID_R2025b
+
+% Check from installed Simscape project directory
+F1_HYBRID_CHECK
+F1_HYBRID_AUDIT
+
+% Short live test (Simscape physics drives V12 renderer)
+F1_HYBRID_RUN('Pace',1,'StopTime',20,'Scenery',true)
+
+% Full test
+F1_HYBRID_RUN('Pace',2,'StopTime',120,'Scenery',true)
+
+% Visual-only origin alignment if mismatched
+F1_HYBRID_RUN('Pace',1,'StopTime',20,'Scenery',true,'Alignment','start')
+
+% Remove bridge without replacing whole project
+F1_HYBRID_REMOVE

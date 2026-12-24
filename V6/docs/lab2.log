@@ -1,0 +1,8 @@
+ENGINEERING {'passed': True}
+DAQ {'passed': True, 'valid': 1684, 'delay_ms': 40.0}
+CAN {'passed': True, 'valid': 1684, 'delay_ms': 40.0}
+HOLDOUT {'passed': True, 'fit_improves_B': False}
+LOOP {'passed': True, 'rows': 2008, 'run_accepted': True, 'diagnostics': []}
+OFFSET {'passed': True, 'rows': 568, 'run_accepted': False, 'diagnostics': ['y_m']}
+TORQUE {'passed': True, 'rows': 408, 'run_accepted': False, 'diagnostics': ['FRONT_DRIVE', 'REAR_DIFFERENCE', 'FRONT_DRIVE', 'REAR_DIFFERENCE', 'FRONT_DRIVE', 'REAR_DIFFERENCE']}
+HYBRID {'passed': True, 'rows': 2008, 'run_accepted': True, 'diagnostics': []}

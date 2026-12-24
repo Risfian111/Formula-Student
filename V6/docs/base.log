@@ -1,0 +1,7 @@
+...........................
+----------------------------------------------------------------------
+Ran 27 tests in 43.917s
+
+OK
+Verified 7 A* commands reaching the chosen corridor. A* 7743 nodes / Dijkstra 9739 nodes over 672 planning decisions.
+25 Hz independent rectangle checks | minimum corner to track edge 1.6751 m | minimum positive SAT separation 0.9572 m

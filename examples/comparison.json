@@ -1,0 +1,26 @@
+{
+  "template": {
+    "solved": 252,
+    "max_residual_m": 9.69758162661094e-11,
+    "wheel_travel_screen_mm": 52,
+    "target_steer_deg": 9.518314867407897,
+    "nearest_rack_mm": 8,
+    "nearest_mean_deg": 9.685864867126572,
+    "front_bump_toe_deg": 0.08402482307169003,
+    "rear_bump_toe_deg": 0.14839723605162983,
+    "range_covers_target": true,
+    "physical_clearance_verified": false
+  },
+  "FS01": {
+    "solved": 252,
+    "max_residual_m": 9.797418432100358e-11,
+    "wheel_travel_screen_mm": 52,
+    "target_steer_deg": 9.518314867407897,
+    "nearest_rack_mm": 8,
+    "nearest_mean_deg": 9.441246468701046,
+    "front_bump_toe_deg": 0.04876819396684771,
+    "rear_bump_toe_deg": 0.10427154602451132,
+    "range_covers_target": true,
+    "physical_clearance_verified": false
+  }
+}

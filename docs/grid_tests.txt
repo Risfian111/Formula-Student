@@ -1,0 +1,14 @@
+test_astar_blocking_and_alternatives (__main__.Grid.test_astar_blocking_and_alternatives) ... ok
+test_astar_objective (__main__.Grid.test_astar_objective) ... ok
+test_configuration (__main__.Grid.test_configuration) ... ok
+test_explorer_and_assets (__main__.Grid.test_explorer_and_assets) ... ok
+test_planner_controls_driving (__main__.Grid.test_planner_controls_driving) ... ok
+test_rectangles (__main__.Grid.test_rectangles) ... ok
+test_telemetry_and_crossings (__main__.Grid.test_telemetry_and_crossings) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 5.115s
+
+OK
+Verified 7 A* commands reaching the chosen corridor. A* 7743 nodes / Dijkstra 9739 nodes over 672 planning decisions.
+25 Hz independent rectangle checks | minimum corner to track edge 1.6751 m | minimum positive SAT separation 0.9572 m

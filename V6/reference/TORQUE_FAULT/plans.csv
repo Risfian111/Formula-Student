@@ -1,0 +1,4 @@
+time_s,s_m,from_lane,command,expanded,status,cost,lane0,lane1,lane2,lane3,lane4,lane5,lane6
+3.38,-23.22968373,0,0,1,follow,-1,0,0,0,0,0,0,0
+3.7,-19.55934647,0,0,1,follow,-1,0,0,0,0,0,0,0
+4.02,-15.58393813,0,1,12,path,18.79870121,0,1,1,1,1,1,1

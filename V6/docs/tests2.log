@@ -1,0 +1,33 @@
+test_clean (regression6.Tests.test_clean) ... ok
+test_fault (regression6.Tests.test_fault) ... Fault detected [{'car': '01', 'channel': 'FRONT_DRIVE', 'time_s': 1.1, 'source': 'CSV', 'value': 5.0}, {'car': '01', 'channel': 'REAR_DIFFERENCE', 'time_s': 1.1, 'source': 'CSV', 'value': 12.0}, {'car': '33', 'channel': 'FRONT_DRIVE', 'time_s': 0.05, 'source': 'substep', 'value': 5.0}, {'car': '33', 'channel': 'REAR_DIFFERENCE', 'time_s': 0.05, 'source': 'substep', 'value': 12.0}, {'car': '01', 'channel': 'FRONT_DRIVE', 'time_s': 1.0, 'source': 'substep', 'value': 5.0}, {'car': '01', 'channel': 'REAR_DIFFERENCE', 'time_s': 1.0, 'source': 'substep', 'value': 12.0}]
+ok
+test_aero_and_rubber (test6.Tests.test_aero_and_rubber) ... ok
+test_alignment (test6.Tests.test_alignment) ... ok
+test_all_original_values (test6.Tests.test_all_original_values) ... ok
+test_assets (test6.Tests.test_assets) ... ok
+test_contact (test6.Tests.test_contact) ... ok
+test_dijkstra (test6.Tests.test_dijkstra) ... ok
+test_holdout (test6.Tests.test_holdout) ... ok
+test_load (test6.Tests.test_load) ... ok
+test_pit_triggers_and_braking (test6.Tests.test_pit_triggers_and_braking) ... ok
+test_plans (test6.Tests.test_plans) ... ok
+test_reference (test6.Tests.test_reference) ... ok
+test_surface (test6.Tests.test_surface) ... ok
+test_telemetry (test6.Tests.test_telemetry) ... RACE | 41968 rows, 5246 times, min corner margin 1.7287 m, min SAT 1.7544 m, pit speed 38.5123 km/h, max drag cut 16.026%, max tyre 66.101 C
+ok
+test_template_and_drivers (test6.Tests.test_template_and_drivers) ... ok
+test_async (extras6.Revision.test_async) ... ok
+test_common_interval (extras6.Revision.test_common_interval) ... ok
+test_curves (extras6.Revision.test_curves) ... ok
+test_export (extras6.Revision.test_export) ... ok
+test_holdout_separation (extras6.Revision.test_holdout_separation) ... ok
+test_hybrid_delay (extras6.Revision.test_hybrid_delay) ... ok
+test_malformed (extras6.Revision.test_malformed) ... ok
+test_pairing (extras6.Revision.test_pairing) ... ok
+test_pit_data (extras6.Revision.test_pit_data) ... ok
+test_sensor_freeze_and_clock (extras6.Revision.test_sensor_freeze_and_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 21.519s
+
+OK

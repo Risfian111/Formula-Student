@@ -1,0 +1,26 @@
+component PassivePort
+% PassivePort
+% Adapter for the unused channels of the legacy four-corner interface.
+% An electrical open circuit, adiabatic boundary and free mechanical end.
+nodes
+    P = foundation.electrical.electrical; % P:left
+    N = foundation.electrical.electrical; % N:left
+    H = foundation.thermal.thermal; % H:left
+    S = foundation.mechanical.rotational.rotational; % S:right
+end
+variables (Access=private)
+    current = {0,'A'};
+    heat = {0,'W'};
+    torque = {0,'N*m'};
+end
+branches
+    current : P.i -> N.i;
+    heat : H.Q -> *;
+    torque : S.t -> *;
+end
+equations
+    current == {0,'A'};
+    heat == {0,'W'};
+    torque == {0,'N*m'};
+end
+end

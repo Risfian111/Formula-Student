@@ -1,0 +1,408 @@
+{
+  "method": "FS01 numerical model, 8 independent states by default",
+  "length_m": 4570.381270341024,
+  "points": 9141,
+  "duration_s": 259.28000000000003,
+  "dt_s": 0.002,
+  "sample_s": 0.04,
+  "min_sat_m": 0.9570671986318945,
+  "closest": [
+    111.82000000000001,
+    "24",
+    "07"
+  ],
+  "contact_samples": 0,
+  "min_center_margin_m": 1.711908396918705,
+  "planner": "01",
+  "step_m": 55.0,
+  "lanes_m": [
+    -3.65,
+    0.0,
+    3.65
+  ],
+  "audit_dijkstra": 672,
+  "audit_expanded": 9739,
+  "plans": 672,
+  "fallbacks": 39,
+  "events": [
+    {
+      "time_s": 5.2,
+      "car": "12",
+      "other": "33",
+      "position": 1
+    },
+    {
+      "time_s": 5.7,
+      "car": "55",
+      "other": "24",
+      "position": 3
+    },
+    {
+      "time_s": 5.8,
+      "car": "01",
+      "other": "07",
+      "position": 5
+    },
+    {
+      "time_s": 6.5600000000000005,
+      "car": "19",
+      "other": "86",
+      "position": 7
+    },
+    {
+      "time_s": 10.88,
+      "car": "01",
+      "other": "24",
+      "position": 4
+    },
+    {
+      "time_s": 12.200000000000001,
+      "car": "19",
+      "other": "07",
+      "position": 6
+    },
+    {
+      "time_s": 14.08,
+      "car": "86",
+      "other": "07",
+      "position": 7
+    },
+    {
+      "time_s": 17.080000000000002,
+      "car": "55",
+      "other": "33",
+      "position": 2
+    },
+    {
+      "time_s": 17.64,
+      "car": "01",
+      "other": "33",
+      "position": 3
+    },
+    {
+      "time_s": 18.72,
+      "car": "19",
+      "other": "24",
+      "position": 5
+    },
+    {
+      "time_s": 19.0,
+      "car": "86",
+      "other": "24",
+      "position": 6
+    },
+    {
+      "time_s": 26.18,
+      "car": "01",
+      "other": "55",
+      "position": 2
+    },
+    {
+      "time_s": 28.560000000000002,
+      "car": "19",
+      "other": "33",
+      "position": 4
+    },
+    {
+      "time_s": 29.12,
+      "car": "86",
+      "other": "33",
+      "position": 5
+    },
+    {
+      "time_s": 33.660000000000004,
+      "car": "86",
+      "other": "19",
+      "position": 4
+    },
+    {
+      "time_s": 54.4,
+      "car": "24",
+      "other": "33",
+      "position": 6
+    },
+    {
+      "time_s": 67.38,
+      "car": "86",
+      "other": "55",
+      "position": 3
+    },
+    {
+      "time_s": 68.04,
+      "car": "01",
+      "other": "12",
+      "position": 1
+    },
+    {
+      "time_s": 95.60000000000001,
+      "car": "19",
+      "other": "55",
+      "position": 4
+    },
+    {
+      "time_s": 96.74000000000001,
+      "car": "07",
+      "other": "33",
+      "position": 7
+    },
+    {
+      "time_s": 102.9,
+      "car": "55",
+      "other": "19",
+      "position": 4
+    },
+    {
+      "time_s": 103.84,
+      "car": "12",
+      "other": "01",
+      "position": 1
+    },
+    {
+      "time_s": 113.28,
+      "car": "07",
+      "other": "24",
+      "position": 6
+    },
+    {
+      "time_s": 119.04,
+      "car": "01",
+      "other": "12",
+      "position": 1
+    },
+    {
+      "time_s": 141.56,
+      "car": "86",
+      "other": "12",
+      "position": 2
+    }
+  ],
+  "drivers": [
+    {
+      "no": "33",
+      "name": "Aruna",
+      "style": "Hemat energi",
+      "base": "086248",
+      "accent": "C7FF39",
+      "trim": "EEFECF",
+      "limit": 23.8,
+      "ay": 6.45,
+      "braking": 3.2,
+      "pedal": 0.8,
+      "headway": 0.4,
+      "attack": 0.13,
+      "line": 0.24,
+      "look": 5.0,
+      "delay": 0.28
+    },
+    {
+      "no": "12",
+      "name": "Jati",
+      "style": "Rem terlambat",
+      "base": "BE1E34",
+      "accent": "FFE89B",
+      "trim": "F3333D",
+      "limit": 26.15,
+      "ay": 7.1,
+      "braking": 4.45,
+      "pedal": 0.94,
+      "headway": 0.3,
+      "attack": 0.44,
+      "line": 0.36,
+      "look": 4.9,
+      "delay": 0.19
+    },
+    {
+      "no": "24",
+      "name": "Bima",
+      "style": "Defensif",
+      "base": "163CA5",
+      "accent": "A8E4FF",
+      "trim": "4687FF",
+      "limit": 24.7,
+      "ay": 6.85,
+      "braking": 3.55,
+      "pedal": 0.87,
+      "headway": 0.35,
+      "attack": 0.31,
+      "line": 0.56,
+      "look": 5.15,
+      "delay": 0.24
+    },
+    {
+      "no": "55",
+      "name": "Kirana",
+      "style": "Apex awal",
+      "base": "F96D0B",
+      "accent": "183651",
+      "trim": "FBCE43",
+      "limit": 25.7,
+      "ay": 7.25,
+      "braking": 3.85,
+      "pedal": 0.92,
+      "headway": 0.3,
+      "attack": 0.48,
+      "line": 0.74,
+      "look": 5.7,
+      "delay": 0.2
+    },
+    {
+      "no": "07",
+      "name": "Sena",
+      "style": "Halus",
+      "base": "862DA4",
+      "accent": "FEB4EB",
+      "trim": "CF40E1",
+      "limit": 25.8,
+      "ay": 7.3,
+      "braking": 3.65,
+      "pedal": 0.89,
+      "headway": 0.39,
+      "attack": 0.32,
+      "line": 0.33,
+      "look": 6.0,
+      "delay": 0.3
+    },
+    {
+      "no": "01",
+      "name": "Aksa",
+      "style": "A* adaptif",
+      "base": "0B2152",
+      "accent": "FFD330",
+      "trim": "F22435",
+      "limit": 28.65,
+      "ay": 7.75,
+      "braking": 4.2,
+      "pedal": 1.0,
+      "headway": 0.24,
+      "attack": 1.0,
+      "line": 0.44,
+      "look": 5.3,
+      "delay": 0.15,
+      "planner": "astar"
+    },
+    {
+      "no": "86",
+      "name": "Lintang",
+      "style": "Agresif",
+      "base": "087C8C",
+      "accent": "B4FFEF",
+      "trim": "11DDCE",
+      "limit": 28.0,
+      "ay": 7.45,
+      "braking": 4.3,
+      "pedal": 0.99,
+      "headway": 0.27,
+      "attack": 0.88,
+      "line": 0.41,
+      "look": 5.05,
+      "delay": 0.23
+    },
+    {
+      "no": "19",
+      "name": "Damar",
+      "style": "Keluar cepat",
+      "base": "D9E3EB",
+      "accent": "F85470",
+      "trim": "1B2535",
+      "limit": 27.1,
+      "ay": 7.0,
+      "braking": 3.6,
+      "pedal": 0.97,
+      "headway": 0.32,
+      "attack": 0.6,
+      "line": 0.2,
+      "look": 5.35,
+      "delay": 0.22
+    }
+  ],
+  "results": [
+    {
+      "no": "01",
+      "finish_s": 231.51633382895463,
+      "net_Wh": 1055.440449787676,
+      "changes": 7,
+      "passes": 6,
+      "peak_kmh": 99.56983335904361,
+      "front_Nm": 0.0,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7837145022015688
+    },
+    {
+      "no": "86",
+      "finish_s": 234.62557273670478,
+      "net_Wh": 1006.0399552525859,
+      "changes": 2,
+      "passes": 6,
+      "peak_kmh": 97.3905831626652,
+      "front_Nm": 0.0,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7844880711021274
+    },
+    {
+      "no": "12",
+      "finish_s": 236.71315946790372,
+      "net_Wh": 913.7589949819695,
+      "changes": 0,
+      "passes": 2,
+      "peak_kmh": 91.16986733195736,
+      "front_Nm": 0.0,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7859374027742447
+    },
+    {
+      "no": "55",
+      "finish_s": 239.74843533975115,
+      "net_Wh": 859.0106794783288,
+      "changes": 0,
+      "passes": 3,
+      "peak_kmh": 89.65261214841243,
+      "front_Nm": 0.0,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.78678829764774
+    },
+    {
+      "no": "19",
+      "finish_s": 241.01521528059922,
+      "net_Wh": 893.4989930939822,
+      "changes": 1,
+      "passes": 5,
+      "peak_kmh": 94.36767145892696,
+      "front_Nm": 0.0,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7862392028821306
+    },
+    {
+      "no": "07",
+      "finish_s": 247.56732228661267,
+      "net_Wh": 778.3952072370396,
+      "changes": 2,
+      "passes": 2,
+      "peak_kmh": 89.98991947073996,
+      "front_Nm": 0.0,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7880380081408833
+    },
+    {
+      "no": "24",
+      "finish_s": 251.35206288061528,
+      "net_Wh": 755.4376874568114,
+      "changes": 1,
+      "passes": 1,
+      "peak_kmh": 86.27513469444918,
+      "front_Nm": 0.0,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.7883992230277459
+    },
+    {
+      "no": "33",
+      "finish_s": 259.2550127272196,
+      "net_Wh": 687.9442716285703,
+      "changes": 0,
+      "passes": 0,
+      "peak_kmh": 83.22852848857572,
+      "front_Nm": 0.0,
+      "rear_error_Nm": 0.0,
+      "soc_end": 0.789445438183377
+    }
+  ]
+}

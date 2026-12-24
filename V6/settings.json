@@ -1,0 +1,62 @@
+{
+  "laps": 2,
+  "duration_s": 630,
+  "step_s": 0.02,
+  "record_s": 0.1,
+  "dashboard_Hz": 8,
+  "pit": {
+    "speed_mps": 11.0,
+    "service_s": 3.5,
+    "wear_limit": 0.63,
+    "hot_C": 106.0,
+    "scheduled": {
+      "01": 1,
+      "24": 1,
+      "19": 1
+    }
+  },
+  "wake": {
+    "length_m": 54,
+    "width_m": 2.3,
+    "drag_cut": 0.3,
+    "downforce_cut": 0.38
+  },
+  "tyres": {
+    "ambient_C": 29.0,
+    "start_C": 52.0,
+    "optimum_C": 78.0,
+    "capacity_J_K": 4700,
+    "wear_J": 950000,
+    "max_grip_loss": 0.32
+  },
+  "contact": {
+    "response": true,
+    "stiffness_N_m": 9600,
+    "damping_Ns_m": 1500,
+    "emergency_gap_m": 7.8
+  },
+  "audit": true,
+  "surface": {
+    "crossfall_deg": 0.65,
+    "ripple_mm": 1.6,
+    "kerb_mm": 48,
+    "wet_start_m": 1070,
+    "wet_end_m": 1820,
+    "wet_grip": 0.78
+  },
+  "ego": {
+    "policy": "astar",
+    "mpc": true,
+    "sample_s": 0.32
+  },
+  "envelope": {
+    "length_m": 3.18,
+    "width_m": 1.52
+  },
+  "check": {
+    "position_m": 0.05,
+    "angle_rad": 0.01,
+    "speed_mps": 0.05,
+    "yaw_rate_radps": 0.02
+  }
+}
